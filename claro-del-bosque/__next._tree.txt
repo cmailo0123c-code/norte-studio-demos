@@ -1,0 +1,6 @@
+:HL["/claro-del-bosque/_next/static/chunks/1g4j1547pg4ri.css","style"]
+:HL["/claro-del-bosque/_next/static/media/cormorant_garamond_latin_wght_italic-s.p.1q5ldnjhl48hf.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/claro-del-bosque/_next/static/media/cormorant_garamond_latin_wght_normal-s.p.1r7_k1rfd8oq6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/claro-del-bosque/_next/static/media/dm_sans_latin_wght_normal-s.p.1kgj20apsnciq.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+1:[["children",{"s":"__PAGE__","h":128}]]
+0:{"b":"vwNkSgDNaGOToOptx5MFT","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
