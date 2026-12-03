@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Demos de Norte Studio</title>
-<meta name="description" content="Cuatro sitios web de demostración hechos por Norte Studio en Santiago: cafetería, pastelería, gimnasio y estudio contable. Pruébalos en escritorio o celular y pide el tuyo por DM.">
+<title>Norte Studio · Que tu negocio aparezca en Google</title>
+<meta name="description" content="Si no te encuentran en Google y Maps, le compran a otro. Norte Studio hace sitios web a medida para que tu negocio aparezca, genere confianza y venda más. Mira las demos.">
 <meta property="og:title" content="Demos de Norte Studio">
-<meta property="og:description" content="Cuatro sitios para mirar antes de pedir el tuyo.">
+<meta property="og:description" content="Si no te encuentran en Google, le compran a otro. Mira las demos y pide tu sitio por DM.">
 <meta property="og:image" content="https://norte-studio-demos.vercel.app/img/og.jpg">
 <meta property="og:url" content="https://norte-studio-demos.vercel.app/">
 <meta name="twitter:card" content="summary_large_image">
@@ -14,7 +14,6 @@
 <meta name="theme-color" content="#0E1513">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230E1513'/%3E%3Cpath d='M20 46V18l24 28V18' fill='none' stroke='%23EEF2EF' stroke-width='6' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preload" as="font" type="font/woff2" href="/fonts/bricolage-latin.woff2" crossorigin>
-<link rel="preload" as="image" href="/img/itw.webp">
 <style>
 @font-face{font-family:"Bricolage";font-style:normal;font-display:swap;font-weight:200 800;font-stretch:75% 100%;src:url(/fonts/bricolage-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:"Bricolage";font-style:normal;font-display:swap;font-weight:200 800;font-stretch:75% 100%;src:url(/fonts/bricolage-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
@@ -90,56 +89,134 @@ body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opa
 @media(max-width:420px){.beta{display:none}}
 
 /* ---------- hero ---------- */
-.hero{position:relative;padding:clamp(120px,15vw,168px) 0 clamp(36px,6vw,72px);isolation:isolate}
+.hero{position:relative;padding:clamp(112px,11vw,140px) 0 clamp(56px,7vw,96px);isolation:isolate}
 .hero .wrap{position:relative;z-index:1}
-.h1{margin:0;font-size:clamp(46px,9.4vw,138px);line-height:.9;letter-spacing:-.045em;font-weight:700;font-variation-settings:"wdth" 86;max-width:11.5ch;text-wrap:balance}
+.hero-grid{display:grid;gap:clamp(40px,5vw,64px);align-items:center}
+@media(min-width:980px){.hero-grid{grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr)}}
+.h1{margin:0;font-size:clamp(44px,6vw,94px);line-height:.92;letter-spacing:-.045em;font-weight:700;font-variation-settings:"wdth" 84;max-width:12ch;text-wrap:balance}
 .h1 .w{display:inline-block;white-space:pre}
-.hero-row{display:grid;gap:26px;margin-top:clamp(26px,3.6vw,44px);align-items:end}
-.lede{margin:0;max-width:44ch;font-size:clamp(17px,1.5vw,19.5px);color:var(--mute)}
+.h1 .w.hl{background:linear-gradient(100deg,var(--snow) 10%,var(--g1) 55%,var(--ice));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lede{margin:clamp(22px,3vw,32px) 0 0;max-width:46ch;font-size:clamp(17px,1.45vw,19.5px);color:var(--mute)}
 .lede b{color:var(--snow);font-weight:600}
-.ctas{display:flex;flex-wrap:wrap;gap:10px}
-@media(min-width:900px){.hero-row{grid-template-columns:1fr auto}}
+.ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:clamp(26px,3vw,36px)}
 @media(max-width:560px){.ctas .btn{flex:1 1 100%}}
 
-.stage{position:relative;margin-top:clamp(40px,6vw,80px);perspective:1800px;perspective-origin:50% 0}
-.browser{--rx:14deg;--sc:.94;position:relative;transform:rotateX(var(--rx)) scale(var(--sc));transform-origin:50% 0;border-radius:clamp(12px,1.4vw,20px);overflow:hidden;background:rgba(10,15,13,.6);border:1px solid var(--line2);box-shadow:0 1px 0 rgba(255,255,255,.08) inset,0 80px 140px -50px rgba(0,0,0,.85),0 0 160px -30px color-mix(in srgb,var(--g1) 55%,transparent);will-change:transform}
-.chrome{display:flex;align-items:center;gap:7px;height:38px;padding:0 14px;background:rgba(238,242,239,.05);border-bottom:1px solid var(--line);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
-.chrome i{width:10px;height:10px;border-radius:50%;background:rgba(238,242,239,.18)}
-.addr{margin:0 auto;display:flex;align-items:center;gap:7px;max-width:62%;height:24px;padding:0 12px;border-radius:8px;background:rgba(0,0,0,.25);font-size:12.5px;color:var(--mute);white-space:nowrap;overflow:hidden}
-.addr svg{width:11px;height:11px;flex:none;opacity:.7}
-.addr span{overflow:hidden;text-overflow:ellipsis;transition:opacity .3s}
-.screen{position:relative;aspect-ratio:1568/735;background:#0b0f0e}
-.screen img,.phone img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}
-.screen img{opacity:0}
-.screen img.on,.phone img.on{opacity:1;z-index:2;animation:wipe 1.1s var(--ease) both}
-.screen img.was,.phone img.was{opacity:1;z-index:1}
-@keyframes wipe{from{clip-path:inset(0 0 100% 0);transform:scale(1.04)}to{clip-path:inset(0 0 0 0);transform:none}}
-.phone{position:absolute;right:clamp(-10px,-1vw,0px);bottom:-9%;width:clamp(104px,18vw,236px);padding:clamp(4px,.55vw,8px);border-radius:clamp(20px,2.8vw,40px);background:linear-gradient(160deg,#2a332f,#0c100f 60%);box-shadow:0 0 0 1px rgba(255,255,255,.08) inset,0 50px 80px -30px rgba(0,0,0,.9),0 0 60px -20px color-mix(in srgb,var(--g1) 60%,transparent);transform:translateY(var(--py,0px));will-change:transform;z-index:3}
-.phone .scr{position:relative;aspect-ratio:780/1520;border-radius:clamp(16px,2.3vw,33px);overflow:hidden;background:#000}
-.phone .scr::before{content:"";position:absolute;top:2.2%;left:50%;width:30%;height:3.2%;border-radius:99px;background:#000;transform:translateX(-50%);z-index:5}
-.phone img{opacity:0}
+/* simulated local search */
+.sim{margin:0;position:relative;justify-self:center;width:min(100%,370px)}
+.device{position:relative;padding:10px;border-radius:44px;background:linear-gradient(160deg,#2b3531,#0c100f 60%);box-shadow:0 0 0 1px rgba(255,255,255,.08) inset,0 60px 100px -40px rgba(0,0,0,.9),0 0 120px -30px color-mix(in srgb,var(--g1) 50%,transparent);transform:rotate(-2deg);transition:transform 1s var(--ease)}
+.sim:hover .device{transform:rotate(0)}
+.dscreen{position:relative;border-radius:34px;overflow:hidden;background:#F6F7F4;color:#1C2320;padding:44px 12px 8px}
+.dscreen::before{content:"";position:absolute;top:12px;left:50%;width:30%;height:22px;border-radius:99px;background:#0c100f;transform:translateX(-50%)}
+.q{display:flex;align-items:center;gap:9px;height:46px;padding:0 16px;border-radius:999px;background:#fff;box-shadow:0 2px 10px rgba(20,30,25,.1);font-size:15px;color:#2A332F}
+.q svg{width:18px;height:18px;flex:none;color:#6B7570}
+.caret{width:2px;height:18px;background:#1C2320;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.map{position:relative;height:92px;margin:10px 0;border-radius:18px;overflow:hidden}
+.map svg{width:100%;height:100%;display:block}
+.pin{position:absolute;width:16px;height:16px;border-radius:50% 50% 50% 0;transform:rotate(-45deg) scale(0);background:#D6453D;box-shadow:0 2px 6px rgba(0,0,0,.25);transition:transform .5s var(--spring)}
+.pin.p1{left:22%;top:30%}.pin.p2{left:56%;top:52%}.pin.p3{left:76%;top:22%}
+.pin.you{left:40%;top:64%;background:#9AA39E}
+.sim.go .pin{transform:rotate(-45deg) scale(1)}
+.sim.go .pin.p2{transition-delay:.1s}.sim.go .pin.p3{transition-delay:.2s}.sim.go .pin.you{transition-delay:.35s}
+.sim.better .pin.you{background:#1F7A55;transform:rotate(-45deg) scale(1.35)}
+.res{list-style:none;margin:0;padding:0;position:relative}
+.res li{position:relative;display:grid;gap:1px;padding:9px 12px;margin-bottom:7px;border-radius:16px;background:#fff;box-shadow:0 1px 3px rgba(20,30,25,.08);opacity:0;transform:translateY(14px);transition:opacity .5s var(--ease),transform .7s var(--ease),background-color .5s,box-shadow .5s}
+.sim.go .res li{opacity:1;transform:none}
+.res b{font-size:15px;font-weight:650;letter-spacing:-.01em}
+.st{font-size:13px;color:#3B4440}
+.st i{font-style:normal;color:#E0A526;letter-spacing:1px;margin:0 3px}
+.meta{font-size:12.5px;color:#6B7570}
+.chips{display:flex;gap:6px;margin-top:4px}
+.chips em{font-style:normal;font-size:11px;font-weight:600;padding:3px 8px;border-radius:999px;background:#EEF3EF;color:#1F5E46}
+.mine{background:#FBF3F2!important}
+.mine b{color:#8B2C25}
+.chips em.no{background:#F6DCDA;color:#8B2C25}
+.r-high,.chips em.yes{display:none}
+.sim.better .mine{background:#EAF6EF!important;box-shadow:0 0 0 2px #1F7A55,0 10px 24px -10px rgba(31,122,85,.5)}
+.sim.better .mine b{color:#14563B}
+.sim.better .r-low,.sim.better .chips em.no{display:none}
+.sim.better .r-high{display:inline}
+.sim.better .chips em.yes{display:inline-block}
+.mine::after{content:"Aquí estás tú";position:absolute;right:10px;top:10px;font-size:10.5px;font-weight:700;letter-spacing:.02em;padding:3px 8px;border-radius:999px;background:#8B2C25;color:#fff}
+.sim.better .mine::after{content:"Primero";background:#1F7A55}
+.toggle{position:relative;display:flex;margin:22px auto 0;padding:4px;width:max-content;border-radius:999px;background:var(--glass);border:1px solid var(--line2);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.toggle button{all:unset;cursor:pointer;position:relative;z-index:1;padding:10px 18px;border-radius:999px;font-size:14.5px;font-weight:600;color:var(--mute);transition:color .3s}
+.toggle button[aria-pressed="true"]{color:var(--bg)}
+.toggle button:focus-visible{outline:2px solid var(--ice)}
+.toggle::before{content:"";position:absolute;top:4px;bottom:4px;left:4px;width:var(--tw,60px);transform:translateX(var(--tx,0));border-radius:999px;background:var(--snow);transition:transform .5s var(--spring),width .5s var(--spring)}
+.sim figcaption{margin-top:12px;text-align:center;font-size:12.5px;color:var(--faint)}
 
-.picker{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(200px,1fr);gap:10px;margin-top:clamp(56px,8vw,96px);overflow-x:auto;scrollbar-width:none;padding:2px;margin-left:calc(var(--gut)*-1);margin-right:calc(var(--gut)*-1);padding-left:var(--gut);padding-right:var(--gut);scroll-snap-type:x mandatory}
-.picker::-webkit-scrollbar{display:none}
-.pk{all:unset;cursor:pointer;scroll-snap-align:start;position:relative;display:grid;grid-template-columns:52px 1fr;align-items:center;gap:12px;padding:10px 14px 14px 10px;border-radius:18px;background:var(--glass);border:1px solid var(--line);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);overflow:hidden;transition:background-color .3s,border-color .3s,transform .4s var(--spring)}
-.pk:hover{background:var(--glass2);transform:translateY(-2px)}
-.pk:focus-visible{outline:2px solid var(--ice);outline-offset:2px}
-.pk img{width:52px;height:52px;border-radius:12px;object-fit:cover;object-position:left top;filter:saturate(.6) brightness(.8);transition:filter .4s}
-.pk b{display:block;font-size:15px;font-weight:600;letter-spacing:-.01em;line-height:1.2}
-.pk small{display:block;color:var(--faint);font-size:13px;margin-top:2px}
-.pk .bar{position:absolute;left:14px;right:14px;bottom:7px;height:2px;border-radius:2px;background:var(--line);overflow:hidden}
-.pk .bar i{position:absolute;inset:0;background:linear-gradient(90deg,var(--g2),var(--g1));transform:scaleX(0);transform-origin:0 50%}
-.pk[aria-pressed="true"]{background:var(--glass2);border-color:var(--line2)}
-.pk[aria-pressed="true"] img{filter:none}
-.pk[aria-pressed="true"] .bar i{animation:fill 6s linear forwards}
-.stage-wrap:hover .pk .bar i,.stage-wrap.paused .pk .bar i{animation-play-state:paused}
-@keyframes fill{to{transform:scaleX(1)}}
-@media(min-width:900px){.picker{overflow:visible;margin-left:0;margin-right:0;padding-left:2px;padding-right:2px}}
+/* ---------- problem bento ---------- */
+.bento{display:grid;gap:14px}
+.pb{position:relative;padding:clamp(24px,3vw,34px);border-radius:28px;background:var(--glass);border:1px solid var(--line);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);overflow:hidden}
+.pb h3{margin:0 0 10px;font-size:clamp(22px,2.1vw,28px);line-height:1.08;letter-spacing:-.025em;font-weight:700;font-variation-settings:"wdth" 88}
+.pb p{margin:0;color:var(--mute);font-size:16px}
+.pb .loss{margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font-size:15px;color:var(--snow)}
+.pb .loss b{color:#F2A49B;font-weight:600}
+.pb .ic{width:30px;height:30px;color:var(--ice);margin-bottom:22px}
+.pb.main{background:linear-gradient(160deg,rgba(214,69,61,.16),rgba(238,242,239,.04) 55%);border-color:rgba(242,164,155,.28)}
+.pb.main h3{font-size:clamp(30px,3.6vw,50px);line-height:.98;max-width:12ch;margin-top:18px}
+.pb.main>p{font-size:clamp(16.5px,1.3vw,18px);max-width:52ch}
+.flag{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:#F2A49B;padding:6px 12px;border-radius:999px;background:rgba(214,69,61,.14);border:1px solid rgba(242,164,155,.3)}
+.flag::before{content:"";width:7px;height:7px;border-radius:50%;background:#F2A49B;animation:pulseR 2s infinite}
+@keyframes pulseR{0%{box-shadow:0 0 0 0 rgba(242,164,155,.6)}70%{box-shadow:0 0 0 8px rgba(242,164,155,0)}100%{box-shadow:0 0 0 0 rgba(242,164,155,0)}}
+.rank{display:grid;gap:9px;margin:26px 0 4px;max-width:420px}
+.rank .row{display:flex;align-items:center;gap:10px}
+.rank .dot{width:10px;height:10px;border-radius:50%;background:var(--line2);flex:none}
+.rank .bar{height:10px;border-radius:6px;background:rgba(238,242,239,.16);width:0;transition:width 1.4s var(--ease)}
+.rank .row:nth-child(2) .bar{transition-delay:.12s}.rank .row:nth-child(3) .bar{transition-delay:.24s}.rank .row:nth-child(4) .bar{transition-delay:.5s}
+.pb.in .rank .bar{width:var(--w)}
+.rank .lost .dot{background:#F2A49B}
+.rank .lost .bar{background:linear-gradient(90deg,#F2A49B,rgba(242,164,155,.2))}
+.rank .lbl{font-size:13px;font-weight:600;color:#F2A49B}
+@media(min-width:900px){
+  .bento{grid-template-columns:1.25fr 1fr 1fr;grid-template-rows:auto auto}
+  .pb.main{grid-row:span 2}
+  .bento .pb:nth-child(4){grid-column:2 / span 2}
+}
+
+/* ---------- loop ---------- */
+.loop-grid{display:grid;gap:clamp(40px,6vw,80px);align-items:center}
+@media(min-width:960px){.loop-grid{grid-template-columns:1fr 1fr}}
+.h2{margin:0 0 22px;font-size:clamp(34px,4.8vw,66px);line-height:.96;letter-spacing:-.04em;font-weight:700;font-variation-settings:"wdth" 84;max-width:15ch;text-wrap:balance}
+.body{margin:0 0 16px;max-width:46ch;color:var(--mute);font-size:clamp(16.5px,1.35vw,18.5px)}
+.loop{position:relative;width:min(100%,460px);aspect-ratio:1;margin:0 auto}
+.loop svg{width:100%;height:100%;overflow:visible}
+.loop #arc{transition:stroke-dashoffset 2.2s var(--ease)}
+.loop.in #arc{stroke-dashoffset:0}
+.node{position:absolute;display:grid;justify-items:center;text-align:center;padding:12px 16px;border-radius:18px;background:rgba(19,28,25,.82);border:1px solid var(--line2);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);transform:translate(-50%,-50%) scale(.85);opacity:0;transition:opacity .6s var(--ease),transform .7s var(--spring);white-space:nowrap}
+.node b{font-size:15.5px;font-weight:650;letter-spacing:-.01em}
+.node small{font-size:12.5px;color:var(--faint)}
+.n1{left:50%;top:12.5%}.n2{left:87.5%;top:50%}.n3{left:50%;top:87.5%}.n4{left:12.5%;top:50%}
+.loop.in .node{opacity:1;transform:translate(-50%,-50%) scale(1)}
+.loop.in .n2{transition-delay:.35s}.loop.in .n3{transition-delay:.7s}.loop.in .n4{transition-delay:1.05s}
+.center{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:grid;text-align:center}
+.center b{font-size:clamp(22px,2.4vw,30px);font-weight:700;letter-spacing:-.03em;font-variation-settings:"wdth" 86;background:linear-gradient(100deg,var(--snow),var(--g1));-webkit-background-clip:text;background-clip:text;color:transparent}
+.center small{color:var(--mute);font-size:14px}
+@media(max-width:520px){.node{padding:8px 10px}.node b{font-size:13.5px}.node small{display:none}.n2{left:84%}.n4{left:16%}}
+
+/* ---------- fixes ---------- */
+.fixes{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.fx{position:relative;display:grid;gap:0;border-radius:28px;border:1px solid var(--line);overflow:hidden;background:var(--glass);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.fx .was,.fx .now{padding:clamp(20px,2.6vw,30px)}
+.fx span{display:block;font-size:12.5px;font-weight:600;margin-bottom:8px}
+.fx .was{color:var(--faint);font-size:16px;background:rgba(0,0,0,.18)}
+.fx .was s{text-decoration-color:rgba(242,164,155,.6);text-decoration-thickness:1.5px}
+.fx .was span{color:#F2A49B}
+.fx .now span{color:var(--ice)}
+.fx h3{margin:0 0 8px;font-size:clamp(21px,2vw,26px);letter-spacing:-.02em;line-height:1.1}
+.fx p{margin:0;color:var(--mute);font-size:16px;max-width:52ch}
+@media(min-width:860px){.fx{grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);align-items:stretch}.fx .was{display:flex;flex-direction:column;justify-content:center}}
+
+/* demo card extras */
+.solves{list-style:none;margin:0 0 26px;padding:0;display:grid;gap:8px}
+.solves li{display:grid;grid-template-columns:20px 1fr;gap:10px;font-size:15px}
+.solves svg{width:18px;height:18px;margin-top:3px;color:var(--cacc)}
 
 /* ---------- section heads ---------- */
 .sec{position:relative;padding:clamp(80px,11vw,150px) 0}
 .sh{display:grid;gap:18px;margin-bottom:clamp(36px,5vw,64px)}
-.sh h2{margin:0;font-size:clamp(36px,6vw,84px);line-height:.94;letter-spacing:-.04em;font-weight:700;font-variation-settings:"wdth" 84;max-width:14ch;text-wrap:balance}
+.sh h2{margin:0;font-size:clamp(34px,5vw,72px);line-height:.95;letter-spacing:-.04em;font-weight:700;font-variation-settings:"wdth" 84;max-width:18ch;text-wrap:balance}
 .sh p{margin:0;max-width:46ch;color:var(--mute);font-size:clamp(16.5px,1.4vw,18.5px)}
 @media(min-width:900px){.sh{grid-template-columns:1fr auto;align-items:end}}
 
@@ -286,10 +363,9 @@ dialog.viewer[open] .vw{animation:vin .55s var(--ease) both}
 .js [data-r].in{opacity:1;transform:none;filter:none}
 @media(prefers-reduced-motion:no-preference){
   .js .h1 .w{opacity:0;filter:blur(14px);transform:translateY(.22em);font-variation-settings:"wdth" 75,"wght" 300;animation:word 1.3s var(--ease) forwards;animation-delay:calc(.08s * var(--i) + .15s)}
-  @keyframes word{to{opacity:1;filter:none;transform:none;font-variation-settings:"wdth" 86,"wght" 700}}
-  .js .hero-row,.js .stage-wrap{animation:up 1.2s var(--ease) both}
-  .js .hero-row{animation-delay:.6s}
-  .js .stage-wrap{animation-delay:.8s}
+  @keyframes word{to{opacity:1;filter:none;transform:none;font-variation-settings:"wdth" 84,"wght" 700}}
+  .js .lede,.js .ctas,.js .sim{animation:up 1.2s var(--ease) both}
+  .js .lede{animation-delay:.55s}.js .ctas{animation-delay:.7s}.js .sim{animation-delay:.5s}
   @keyframes up{from{opacity:0;transform:translateY(40px)}}
 }
 @media(prefers-reduced-motion:reduce){
@@ -301,7 +377,7 @@ dialog.viewer[open] .vw{animation:vin .55s var(--ease) both}
 </head>
 <body>
 <script>document.documentElement.classList.add('js')</script>
-<a class="skip" href="#demos">Ir a las demos</a>
+<a class="skip" href="#problema">Ir al contenido</a>
 
 <header class="nav" id="nav">
   <div class="pill">
@@ -311,7 +387,7 @@ dialog.viewer[open] .vw{animation:vin .55s var(--ease) both}
       <span class="beta"><i></i>Demos beta</span>
     </a>
     <nav class="links" aria-label="Secciones">
-      <a href="#demos">Demos</a><a href="#proceso">Proceso</a><a href="#planes">Planes</a>
+      <a href="#problema">El problema</a><a href="#solucion">La solución</a><a href="#demos">Demos</a><a href="#planes">Planes</a>
     </nav>
     <a class="btn btn-snow mag" href="https://ig.me/m/norte.studio.cl" target="_blank" rel="noopener">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>
@@ -321,41 +397,151 @@ dialog.viewer[open] .vw{animation:vin .55s var(--ease) both}
 </header>
 
 <main>
+  <!-- HERO: el problema en una imagen -->
   <section class="hero" aria-labelledby="h1">
     <div class="aurora" aria-hidden="true"><i class="a1"></i><i class="a2"></i><i class="a3"></i></div>
-    <div class="wrap">
-      <h1 class="h1" id="h1" aria-label="Cuatro sitios para mirar antes de pedir el tuyo."></h1>
-      <div class="hero-row">
-        <p class="lede"><b>Demos de visualización</b> de sitios que diseñé y programé desde cero para cuatro rubros de Santiago. Pruébalos acá mismo, en escritorio o en celular, y dime cuál se parece a lo que quieres.</p>
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <h1 class="h1" id="h1" aria-label="Si no te encuentran en Google, le compran a otro."></h1>
+        <p class="lede">Antes de visitarte, tus clientes te buscan en <b>Google y en Google Maps</b>. Si no apareces, o apareces sin web, con pocas reseñas y datos viejos, eligen al negocio de al lado. Aunque tu producto sea mejor.</p>
         <div class="ctas">
-          <a class="btn btn-snow mag" href="#demos"><span>Probar las demos</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-          <a class="btn btn-glass mag" href="https://ig.me/m/norte.studio.cl" target="_blank" rel="noopener"><span>Escríbeme por DM</span></a>
+          <a class="btn btn-snow mag" href="https://ig.me/m/norte.studio.cl" target="_blank" rel="noopener"><span>Quiero que me encuentren</span></a>
+          <a class="btn btn-glass mag" href="#problema"><span>Ver qué está pasando</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         </div>
       </div>
 
-      <div class="stage-wrap" id="stageWrap">
-        <div class="stage" id="stage">
-          <div class="browser" id="browser">
-            <div class="chrome" aria-hidden="true"><i></i><i></i><i></i>
-              <div class="addr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span id="addr">into-the-woods-caf.vercel.app</span></div>
+      <figure class="sim" id="sim" aria-label="Ejemplo ilustrativo: resultados de una búsqueda local, hoy y con un buen sitio web">
+        <div class="device">
+          <div class="dscreen">
+            <div class="q"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2" stroke-linecap="round"/></svg><span id="qtext"></span><i class="caret" aria-hidden="true"></i></div>
+            <div class="map" aria-hidden="true">
+              <svg viewBox="0 0 320 120" preserveAspectRatio="xMidYMid slice"><rect width="320" height="120" fill="#E8EDE6"/><path d="M-10 84 C 60 70, 120 96, 200 72 S 300 60, 340 70" stroke="#fff" stroke-width="10" fill="none"/><path d="M90 -10 L 120 130" stroke="#fff" stroke-width="8"/><path d="M230 -10 L 210 130" stroke="#fff" stroke-width="6"/><path d="M-10 30 L 330 40" stroke="#fff" stroke-width="5"/><rect x="140" y="8" width="44" height="26" rx="4" fill="#D5E3CF"/><rect x="250" y="80" width="50" height="30" rx="4" fill="#D5E3CF"/></svg>
+              <span class="pin p1"></span><span class="pin p2"></span><span class="pin p3"></span><span class="pin you"></span>
             </div>
-            <div class="screen" id="screen"></div>
+            <ol class="res" id="res">
+              <li data-id="a"><b>Café La Esquina</b><span class="st">4,7 <i>★★★★★</i> (318)</span><span class="meta">Cafetería · Abierto</span><span class="chips"><em>Sitio web</em><em>Cómo llegar</em></span></li>
+              <li data-id="b"><b>Tostaduría del Parque</b><span class="st">4,6 <i>★★★★★</i> (241)</span><span class="meta">Cafetería · Abierto</span><span class="chips"><em>Sitio web</em><em>Cómo llegar</em></span></li>
+              <li data-id="c"><b>Panadería San Telmo</b><span class="st">4,5 <i>★★★★☆</i> (406)</span><span class="meta">Panadería · Abierto</span><span class="chips"><em>Sitio web</em><em>Cómo llegar</em></span></li>
+              <li data-id="you" class="mine"><b>Tu negocio</b><span class="st"><span class="r-low">4,2 <i>★★★★☆</i> (7)</span><span class="r-high">4,8 <i>★★★★★</i> (126)</span></span><span class="meta"><span class="r-low">Horario no confirmado</span><span class="r-high">Cafetería · Abierto</span></span><span class="chips"><em class="no">Sin sitio web</em><em class="yes">Sitio web</em><em class="yes">Cómo llegar</em></span></li>
+            </ol>
           </div>
-          <div class="phone" id="phone" aria-hidden="true"><div class="scr" id="pscr"></div></div>
         </div>
-        <div class="picker" id="picker" aria-label="Elegir demo"></div>
+        <div class="toggle" role="group" aria-label="Comparar">
+          <button id="tNow" aria-pressed="true">Hoy</button>
+          <button id="tNew" aria-pressed="false">Con un buen sitio</button>
+        </div>
+        <figcaption>Ejemplo ilustrativo. Nombres y cifras inventados.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- PROBLEMA -->
+  <section class="sec" id="problema" aria-labelledby="h-prob">
+    <div class="wrap">
+      <div class="sh">
+        <h2 id="h-prob" data-r>Tu producto puede ser el mejor del barrio. Si nadie lo encuentra, da lo mismo.</h2>
+        <p data-r style="--d:.1s">Casi nunca es la comida, el servicio o el precio. Es lo que pasa antes de que el cliente llegue a tu puerta.</p>
+      </div>
+
+      <div class="bento">
+        <article class="pb main spot" data-r>
+          <span class="flag">El problema principal</span>
+          <h3>No apareces cuando te buscan.</h3>
+          <p>Alguien escribe “cafetería cerca de mí” o “pastelería en Providencia”. Google muestra primero a los negocios con web, ficha completa en Maps y buenas reseñas. Si a ti te falta eso, quedas abajo o no apareces. Y ese cliente, que estaba a dos cuadras, se va donde otro.</p>
+          <div class="rank" aria-hidden="true">
+            <div class="row"><span class="dot"></span><span class="bar" style="--w:92%"></span></div>
+            <div class="row"><span class="dot"></span><span class="bar" style="--w:80%"></span></div>
+            <div class="row"><span class="dot"></span><span class="bar" style="--w:71%"></span></div>
+            <div class="row lost"><span class="dot"></span><span class="bar" style="--w:30%"></span><span class="lbl">tú</span></div>
+          </div>
+          <p class="loss"><b>Lo que pierdes:</b> clientes nuevos todos los días, sin enterarte.</p>
+        </article>
+
+        <article class="pb spot" data-r style="--d:.08s">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <h3>Te encuentran, pero no confían.</h3>
+          <p>Sin web, con fotos viejas o con un horario que no calza, el cliente duda. Y cuando duda, elige al que se ve más serio.</p>
+          <p class="loss"><b>Lo que pierdes:</b> al cliente que ya estaba decidido.</p>
+        </article>
+
+        <article class="pb spot" data-r style="--d:.16s">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M8 21h8" stroke-linecap="round"/></svg>
+          <h3>Tu web no está a la altura de lo que vendes.</h3>
+          <p>Un sitio genérico o anticuado hace que tu producto se vea más barato de lo que es. La primera impresión se lleva toda la atención.</p>
+          <p class="loss"><b>Lo que pierdes:</b> el valor que tu producto merece.</p>
+        </article>
+
+        <article class="pb spot" data-r style="--d:.24s">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 5h16v11H8l-4 4z" stroke-linejoin="round"/><path d="M8 9h8M8 12h5" stroke-linecap="round"/></svg>
+          <h3>No queda claro qué ofreces ni cómo pedir.</h3>
+          <p>Si para ver la carta, el precio o el WhatsApp hay que buscar en historias de Instagram, mucha gente se aburre y se va.</p>
+          <p class="loss"><b>Lo que pierdes:</b> pedidos que estaban a un clic.</p>
+        </article>
       </div>
     </div>
   </section>
 
-  <section class="sec" id="demos" aria-labelledby="h-demos">
+  <!-- EL CÍRCULO -->
+  <section class="sec loop-sec" aria-labelledby="h-loop">
+    <div class="wrap loop-grid">
+      <div>
+        <h2 id="h-loop" class="h2" data-r>Google premia a los negocios que se ven bien y tienen buena reputación.</h2>
+        <p class="body" data-r style="--d:.1s">Funciona como un círculo: un buen sitio y una ficha completa hacen que más gente te encuentre. Más gente te visita y te califica. Más reseñas buenas te suben en Maps. Y eso trae más clientes.</p>
+        <p class="body" data-r style="--d:.16s">Si el círculo no parte, gira al revés: pocas visitas, pocas reseñas, cada vez más abajo.</p>
+      </div>
+      <div class="loop" data-r style="--d:.1s" aria-label="Círculo: te encuentran, confían, te eligen, te califican, y vuelves a aparecer más arriba">
+        <svg viewBox="0 0 400 400" aria-hidden="true">
+          <defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="var(--g2)"/><stop offset=".5" stop-color="#9FD6CB"/><stop offset="1" stop-color="var(--g1)"/></linearGradient></defs>
+          <circle cx="200" cy="200" r="150" fill="none" stroke="rgba(238,242,239,.1)" stroke-width="2"/>
+          <circle id="arc" cx="200" cy="200" r="150" fill="none" stroke="url(#lg)" stroke-width="3" stroke-linecap="round" stroke-dasharray="942" stroke-dashoffset="942" transform="rotate(-90 200 200)"/>
+          <circle class="runner" r="7" fill="#EEF2EF"><animateMotion dur="7s" repeatCount="indefinite" path="M200 50 a150 150 0 1 1 -0.1 0"/></circle>
+        </svg>
+        <span class="node n1"><b>Te encuentran</b><small>en Google y Maps</small></span>
+        <span class="node n2"><b>Confían</b><small>por cómo te ves</small></span>
+        <span class="node n3"><b>Te eligen</b><small>piden o llegan</small></span>
+        <span class="node n4"><b>Te califican</b><small>y te recomiendan</small></span>
+        <span class="center"><b>Más clientes</b><small>mejor reputación</small></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOLUCIÓN -->
+  <section class="sec" id="solucion" aria-labelledby="h-sol">
     <div class="wrap">
       <div class="sh">
-        <h2 id="h-demos" data-r>Cada rubro habla distinto.</h2>
-        <p data-r style="--d:.1s">Misma calidad, cuatro identidades. Toca <b>Probar aquí</b> para navegar la demo real sin salir de esta página.</p>
+        <h2 id="h-sol" data-r>Lo que hago para que vendas más y te recomienden.</h2>
+        <p data-r style="--d:.1s">Un sitio a tu medida, pensado para que te encuentren, te crean y te escriban.</p>
+      </div>
+      <ol class="fixes">
+        <li class="fx spot" data-r>
+          <div class="was"><span>Hoy</span><s>No apareces o quedas abajo en Google y Maps.</s></div>
+          <div class="now"><span>Con tu sitio</span><h3>Una web que Google entiende</h3><p>Rápida en celular, con tu rubro, comuna y horarios bien escritos, y conectada a tu ficha de Google Maps con el botón “Cómo llegar”.</p></div>
+        </li>
+        <li class="fx spot" data-r style="--d:.08s">
+          <div class="was"><span>Hoy</span><s>Pocas reseñas y nadie te recuerda dejarlas.</s></div>
+          <div class="now"><span>Con tu sitio</span><h3>Reseñas que trabajan por ti</h3><p>Tus mejores opiniones a la vista y un acceso directo para que tus clientes felices te califiquen en Google.</p></div>
+        </li>
+        <li class="fx spot" data-r style="--d:.16s">
+          <div class="was"><span>Hoy</span><s>Tu web se ve genérica o no tienes.</s></div>
+          <div class="now"><span>Con tu sitio</span><h3>Un diseño que hace lucir tu producto</h3><p>Hecho desde cero con tu identidad, tus fotos y tu tono. Que el cliente se fije en lo que vendes, no en una plantilla.</p></div>
+        </li>
+        <li class="fx spot" data-r style="--d:.24s">
+          <div class="was"><span>Hoy</span><s>Carta, precios y contacto perdidos en Instagram.</s></div>
+          <div class="now"><span>Con tu sitio</span><h3>Pedir es fácil</h3><p>Carta clara, horario, mapa y botón de WhatsApp siempre a mano. Menos preguntas por DM, más pedidos.</p></div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- DEMOS -->
+  <section class="sec" id="demos" aria-labelledby="h-demos" style="padding-top:clamp(40px,6vw,80px)">
+    <div class="wrap">
+      <div class="sh">
+        <h2 id="h-demos" data-r>Así se ve un negocio que da ganas de visitar.</h2>
+        <p data-r style="--d:.1s">Cuatro demos de visualización. Toca <b>Probar aquí</b> para navegarlas en escritorio o en celular sin salir de esta página.</p>
       </div>
       <div class="stack" id="stack"></div>
-      <p class="note">Demos de concepto. Las fotos son referenciales y los nombres de los negocios pertenecen a sus dueños.</p>
+      <p class="note">Miga &amp; Horno y Claro del Bosque son negocios ficticios. En todas las demos, las fotos son referenciales.</p>
     </div>
   </section>
 
@@ -363,12 +549,12 @@ dialog.viewer[open] .vw{animation:vin .55s var(--ease) both}
     <div class="wrap">
       <div class="sh"><h2 id="h-proc" data-r>De un DM a tu sitio publicado.</h2></div>
       <div class="steps-w" id="steps">
-      <span class="track" aria-hidden="true"><i></i></span>
-      <ol class="steps">
-        <li class="step spot" data-r><span class="n" aria-hidden="true">1</span><h3>Me escribes por DM</h3><p>Me cuentas qué vendes, a quién y qué quieres lograr. Te respondo con preguntas concretas, no con un formulario.</p></li>
-        <li class="step spot" data-r style="--d:.12s"><span class="n" aria-hidden="true">2</span><h3>Ves una primera versión</h3><p>Diseño la portada con tu rubro, tus colores y tus textos reales. La revisas en tu celular antes de seguir.</p></li>
-        <li class="step spot" data-r style="--d:.24s"><span class="n" aria-hidden="true">3</span><h3>Publicamos</h3><p>Termino las secciones, conecto WhatsApp, mapa y formulario, y tu sitio queda en línea con tu dominio.</p></li>
-      </ol>
+        <span class="track" aria-hidden="true"><i></i></span>
+        <ol class="steps">
+          <li class="step spot" data-r><span class="n" aria-hidden="true">1</span><h3>Me escribes por DM</h3><p>Me cuentas qué vendes, dónde estás y qué quieres lograr. Reviso cómo apareces hoy en Google y te digo qué está fallando.</p></li>
+          <li class="step spot" data-r style="--d:.12s"><span class="n" aria-hidden="true">2</span><h3>Ves una primera versión</h3><p>Diseño la portada con tu rubro, tus colores y tus textos reales. La revisas en tu celular antes de seguir.</p></li>
+          <li class="step spot" data-r style="--d:.24s"><span class="n" aria-hidden="true">3</span><h3>Publicamos</h3><p>Termino las secciones, conecto WhatsApp, Maps y reseñas, y tu sitio queda en línea con tu dominio.</p></li>
+        </ol>
       </div>
     </div>
   </section>
@@ -380,13 +566,13 @@ dialog.viewer[open] .vw{animation:vin .55s var(--ease) both}
         <article class="plan spot" data-r>
           <h3>Landing</h3>
           <div class="price">$89.990<small>pago único</small></div>
-          <p>Una página para presentar tu negocio y recibir mensajes.</p>
+          <p>Para empezar a aparecer: una página que presenta tu negocio y recibe mensajes.</p>
           <ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12.5l4.5 4.5L19 7.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Diseño propio, no plantilla</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12.5l4.5 4.5L19 7.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Botones de WhatsApp e Instagram</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12.5l4.5 4.5L19 7.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Mapa y SEO básico</li></ul>
         </article>
         <article class="plan feat spot" data-r style="--d:.1s">
           <h3>Sitio de 3 a 5 páginas</h3>
           <div class="price">$189.990<small>+ $30.000 al mes de mantención</small></div>
-          <p>Como Olivia’s o Into the Woods: carta, historia, reseñas y contacto.</p>
+          <p>Como Miga &amp; Horno o Claro del Bosque: carta, historia, reseñas y contacto.</p>
           <ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12.5l4.5 4.5L19 7.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Todo lo de la landing</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12.5l4.5 4.5L19 7.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Formulario de contacto</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12.5l4.5 4.5L19 7.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Revisión y cambios menores cada mes</li></ul>
         </article>
         <article class="plan spot" data-r style="--d:.2s">
@@ -403,8 +589,8 @@ dialog.viewer[open] .vw{animation:vin .55s var(--ease) both}
   <section class="close" id="close" aria-labelledby="h-close">
     <div class="aurora" aria-hidden="true"><i class="a1"></i><i class="a2"></i><i class="a3"></i></div>
     <div class="wrap">
-      <h2 id="h-close" data-r>¿Cuál se parece a tu negocio?</h2>
-      <p data-r style="--d:.1s">Mándame el nombre de la demo que más te gustó y tu rubro. Te respondo con una idea concreta para tu sitio.</p>
+      <h2 id="h-close" data-r>Hoy alguien buscó lo que vendes. ¿Te encontró a ti?</h2>
+      <p data-r style="--d:.1s">Escríbeme el nombre de tu negocio y tu comuna. Te digo cómo apareces hoy en Google y qué haría para que te encuentren más clientes.</p>
       <a class="btn btn-snow mag" href="https://ig.me/m/norte.studio.cl" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>
         <span>Escribir a @norte.studio.cl</span>
@@ -446,67 +632,70 @@ dialog.viewer[open] .vw{animation:vin .55s var(--ease) both}
 
 <script>
 const D=[
- {name:"Into the Woods",kind:"Cafetería",where:"Cafetería temática en Providencia",url:"https://into-the-woods-caf.vercel.app/",k:"itw",
-  pitch:"Un café con decoración de bosque encantado. El sitio cuenta esa historia: carta escrita como libro de cuentos, ramas que acompañan el scroll y un tono cálido que invita a ir.",
-  sections:"El bosque, carta, pequeños placeres, reseñas, delivery y cómo llegar",type:"Cormorant y DM Sans",goal:"Que más gente pida a domicilio o llegue al local",
-  c:{bg:"#1B2E26",fg:"#F3EFE3",acc:"#C6A676",on:"#1B2E26"},g:["#C6A676","#3E7A5C"],sw:["#1B2E26","#C6A676","#F3EFE3","#5E7A63"]},
- {name:"Olivia’s",kind:"Pastelería",where:"Café, panadería y pastelería en Las Condes",url:"https://cafeter-a-y-pasteler-a-olivia-s.vercel.app/",k:"oli",
-  pitch:"Una pastelería de barrio con pan tibio y mesas junto a la ventana. El sitio prioriza el menú y un pedido en tres pasos por WhatsApp, sin registrarse.",
-  sections:"Historia, menú, pedidos, reseñas, prensa y cómo llegar",type:"Fraunces y DM Sans",goal:"Recibir pedidos por WhatsApp sin fricción",
+ {name:"Miga & Horno",kind:"Pastelería",where:"Café, panadería y pastelería · negocio ficticio",url:"/miga-y-horno/",k:"myh",
+  pitch:"Una pastelería de barrio con pan de masa madre. El sitio pone el menú adelante y permite armar el pedido y mandarlo por WhatsApp en tres pasos, sin registrarse.",
+  solves:["Pedido por WhatsApp con carrito y total","Botón “Cómo llegar” y horario siempre visibles","Reseñas a la vista para dar confianza"],
+  type:"Fraunces y DM Sans",
   c:{bg:"#F5F2EA",fg:"#2F2421",acc:"#9E4B30",on:"#FFFFFF"},g:["#D07A55","#8C5A44"],sw:["#F5F2EA","#9E4B30","#2F2421","#D9C7B4"]},
+ {name:"Claro del Bosque",kind:"Cafetería",where:"Cafetería temática · negocio ficticio",url:"/claro-del-bosque/",k:"cdb",
+  pitch:"Un café con decoración de bosque encantado. El sitio cuenta esa historia: carta escrita como libro de cuentos, ramas que acompañan el scroll y un tono cálido que invita a ir.",
+  solves:["Valoración de Google destacada desde la portada","Carta completa con precios, sin buscar en Instagram","Delivery y mapa a un toque"],
+  type:"Cormorant y DM Sans",
+  c:{bg:"#1B2E26",fg:"#F3EFE3",acc:"#C6A676",on:"#1B2E26"},g:["#C6A676","#3E7A5C"],sw:["#1B2E26","#C6A676","#F3EFE3","#5E7A63"]},
  {name:"Method Lab",kind:"Gimnasio",where:"Gimnasio boutique en Providencia",url:"https://methodlab-six.vercel.app/",k:"ml",
   pitch:"Entrenamiento con evaluación y seguimiento, para grupos chicos. El sitio habla como un laboratorio de rendimiento: titulares directos, método en cuatro pasos y planes para armar.",
-  sections:"Método, servicios, planes, instalaciones, preguntas y contacto",type:"Barlow Condensed y Manrope",goal:"Que agenden la evaluación gratuita",
+  solves:["Un solo objetivo claro: agendar la evaluación","Planes y precios explicados sin letra chica","Preguntas frecuentes que quitan dudas antes del DM"],
+  type:"Barlow Condensed y Manrope",
   c:{bg:"#0E1112",fg:"#F2F2F0",acc:"#D2232A",on:"#FFFFFF"},g:["#D2232A","#2D52E0"],sw:["#0E1112","#D2232A","#F2F2F0","#2A3131"]},
  {name:"Contabiliario",kind:"Estudio contable",where:"Estudio contable para pymes",url:"https://contabiliario.vercel.app/",k:"con",
   pitch:"Contabilidad e impuestos explicados sin jerga. El sitio parte preguntando en qué situación estás y te lleva a contarla, con un tono tranquilo que da confianza.",
-  sections:"Cómo te ayudamos, cómo funciona, IVA 27 bis, equipo, preguntas y contacto",type:"Source Serif 4 y Manrope",goal:"Que el visitante cuente su caso por WhatsApp",
+  solves:["Textos simples que generan confianza","Cada sección termina en un “cuéntanos tu caso”","WhatsApp flotante en todas las páginas"],
+  type:"Source Serif 4 y Manrope",
   c:{bg:"#FBF9F7",fg:"#23112E",acc:"#3B1B49",on:"#FFFFFF"},g:["#8A55A8","#C9A9DD"],sw:["#FBF9F7","#3B1B49","#23112E","#A296AC"]}
 ];
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const root=document.documentElement;
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
-const host=u=>u.replace('https://','').replace(/\/$/,'');
+const abs=u=>u.startsWith('http')?u:location.origin+u;
+const host=u=>abs(u).replace(/^https?:\/\//,'').replace(/\/$/,'');
 const ext='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 const play='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.6-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg>';
+const chk='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 
-/* headline words */
+/* headline */
 const h1=$('#h1');
-h1.innerHTML=h1.getAttribute('aria-label').split(' ').map((w,i)=>`<span class="w" aria-hidden="true" style="--i:${i}">${w}</span>`).join(' ');
+h1.innerHTML=h1.getAttribute('aria-label').split(' ').map((w,i)=>`<span class="w${/Google,/.test(w)?' hl':''}" aria-hidden="true" style="--i:${i}">${w}</span>`).join(' ');
 
-/* ---------- hero showcase ---------- */
-const screen=$('#screen'),pscr=$('#pscr'),picker=$('#picker'),sw=$('#stageWrap');
-D.forEach((d,i)=>{
-  screen.insertAdjacentHTML('beforeend',`<img src="/img/${d.k}.webp" alt="Portada de la demo ${d.name} en escritorio" width="1568" height="735" ${i?'loading="lazy"':''}>`);
-  pscr.insertAdjacentHTML('beforeend',`<img src="/img/${d.k}-m.webp" alt="" width="780" height="1520" ${i?'loading="lazy"':''}>`);
-  picker.insertAdjacentHTML('beforeend',`<button class="pk" aria-pressed="false" data-i="${i}"><img src="/img/${d.k}-sm.webp" alt="" width="52" height="52"><span><b>${d.name}</b><small>${d.kind}</small></span><span class="bar" aria-hidden="true"><i></i></span></button>`);
-});
-const simgs=[...screen.children],pimgs=[...pscr.children],pks=[...picker.children];
-let cur=-1;
-function show(i){
-  if(i===cur)return;
-  const prev=cur;cur=i;
-  [simgs,pimgs].forEach(set=>set.forEach((im,k)=>{
-    im.classList.remove('on','was');
-    if(k===prev)im.classList.add('was');
-    if(k===i){void im.offsetWidth;im.classList.add('on')}
-  }));
-  pks.forEach((b,k)=>{b.setAttribute('aria-pressed',k===i);const bar=b.querySelector('.bar i');bar.style.animation='none';void bar.offsetWidth;bar.style.animation=''});
-  root.style.setProperty('--g1',D[i].g[0]);root.style.setProperty('--g2',D[i].g[1]);
-  const a=$('#addr');a.style.opacity=0;setTimeout(()=>{a.textContent=host(D[i].url);a.style.opacity=1},200);
+/* ---------- local search simulation ---------- */
+const sim=$('#sim'),res=$('#res'),qtext=$('#qtext'),tNow=$('#tNow'),tNew=$('#tNew'),tog=$('.toggle');
+const QUERY='cafetería cerca de mí';
+let better=false,userTouched=false;
+function placeToggle(){const b=better?tNew:tNow;tog.style.setProperty('--tw',b.offsetWidth+'px');tog.style.setProperty('--tx',(b.offsetLeft-4)+'px')}
+function setBetter(v){
+  if(v===better)return;
+  const items=[...res.children],first=new Map(items.map(li=>[li,li.getBoundingClientRect().top]));
+  better=v;sim.classList.toggle('better',v);
+  const mine=res.querySelector('.mine');
+  if(v)res.prepend(mine);else res.append(mine);
+  if(!reduce){items.forEach(li=>{const d=first.get(li)-li.getBoundingClientRect().top;if(!d)return;li.style.transition='none';li.style.transform=`translateY(${d}px)`;requestAnimationFrame(()=>{requestAnimationFrame(()=>{li.style.transition='';li.style.transform=''})})})}
+  tNow.setAttribute('aria-pressed',!v);tNew.setAttribute('aria-pressed',v);placeToggle();
 }
-pks.forEach((b,i)=>{
-  b.addEventListener('click',()=>show(i));
-  b.querySelector('.bar i').addEventListener('animationend',()=>{if(!reduce)show((cur+1)%D.length)});
-});
-show(0);
-/* clicking the stage opens the live viewer */
-$('#stage').addEventListener('click',()=>openV(cur));
-$('#stage').style.cursor='zoom-in';
-document.addEventListener('visibilitychange',()=>sw.classList.toggle('paused',document.hidden));
+tNow.addEventListener('click',()=>{userTouched=true;setBetter(false)});
+tNew.addEventListener('click',()=>{userTouched=true;setBetter(true)});
+addEventListener('resize',placeToggle);
+document.fonts?.ready.then(placeToggle);placeToggle();
+function runSim(){
+  if(reduce){qtext.textContent=QUERY;sim.classList.add('go');return}
+  let i=0;const t=setInterval(()=>{qtext.textContent=QUERY.slice(0,++i);if(i>=QUERY.length){clearInterval(t);setTimeout(()=>sim.classList.add('go'),250);
+    res.querySelectorAll('li').forEach((li,k)=>li.style.transitionDelay=(.35+k*.14)+'s');
+    setTimeout(()=>res.querySelectorAll('li').forEach(li=>li.style.transitionDelay=''),2200);
+    setTimeout(()=>{if(!userTouched)setBetter(true)},4200);
+  }},55);
+}
+new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){o.disconnect();setTimeout(runSim,700)}},{threshold:.3}).observe(sim);
 
-/* ---------- stacked cards ---------- */
+/* ---------- demo cards ---------- */
 const stack=$('#stack');
 D.forEach((d,i)=>{
   stack.insertAdjacentHTML('beforeend',`
@@ -516,11 +705,10 @@ D.forEach((d,i)=>{
       <h3 id="c${i}">${d.name}</h3>
       <p class="where">${d.where}</p>
       <p class="pitch">${d.pitch}</p>
+      <ul class="solves" aria-label="Qué resuelve">${d.solves.map(s=>`<li>${chk}<span>${s}</span></li>`).join('')}</ul>
       <dl class="facts">
-        <div><dt>Secciones</dt><dd>${d.sections}</dd></div>
         <div><dt>Tipografía</dt><dd>${d.type}</dd></div>
         <div><dt>Colores</dt><dd><div class="sw">${d.sw.map(h=>`<span style="background:${h}" data-hex="${h}"></span>`).join('')}</div></dd></div>
-        <div><dt>Pensado para</dt><dd>${d.goal}</dd></div>
       </dl>
       <div class="acts">
         <button class="btn btn-acc mag" data-open="${i}">${play}<span>Probar aquí</span></button>
@@ -546,13 +734,11 @@ function layout(){
   const W=vstage.clientWidth,H=vstage.clientHeight;
   if(vmode==='d'){
     const bar=38,w=Math.min(W,(H-bar)*1440/900,1600),h=w*900/1440;
-    vframe.style.width=w+'px';vframe.style.height=(h+bar)+'px';
-    vs.style.width=w+'px';vs.style.height=h+'px';
+    vframe.style.width=w+'px';vframe.style.height=(h+bar)+'px';vs.style.width=w+'px';vs.style.height=h+'px';
     if(ifr){ifr.style.width='1440px';ifr.style.height='900px';ifr.style.transform=`scale(${w/1440})`}
   }else{
     const pad=20,h=Math.min(H-8,860)-pad,w=h*390/844;
-    vframe.style.width=(w+pad)+'px';vframe.style.height=(h+pad)+'px';
-    vs.style.width=w+'px';vs.style.height=h+'px';
+    vframe.style.width=(w+pad)+'px';vframe.style.height=(h+pad)+'px';vs.style.width=w+'px';vs.style.height=h+'px';
     if(ifr){ifr.style.width='390px';ifr.style.height='844px';ifr.style.transform=`scale(${h/844})`}
   }
 }
@@ -580,7 +766,7 @@ $('#vm').addEventListener('click',()=>{if(vmode!=='m'){vmode='m';load()}});
 addEventListener('resize',()=>{if(V.open)layout()});
 
 /* ---------- scroll choreography ---------- */
-const nav=$('#nav'),browser=$('#browser'),phone=$('#phone'),stage=$('#stage'),steps=$('#steps'),dmf=$('#dmf'),closeS=$('#close');
+const nav=$('#nav'),steps=$('#steps'),dmf=$('#dmf'),closeS=$('#close');
 let lastY=scrollY,ticking=false;
 function frame(){
   ticking=false;
@@ -589,15 +775,10 @@ function frame(){
   nav.classList.toggle('hide',y>lastY&&y>600&&!V.open);
   lastY=y;
   if(!reduce){
-    const r=stage.getBoundingClientRect();
-    const p=Math.min(Math.max((vh-r.top)/(vh*.9),0),1);
-    browser.style.setProperty('--rx',(14*(1-p))+'deg');
-    browser.style.setProperty('--sc',(.94+.06*p).toFixed(4));
-    phone.style.setProperty('--py',(-60*p)+'px');
-    if(innerWidth>=960){
+    if(innerWidth>=960&&innerHeight>=860){
       cards.forEach((c,i)=>{
         const n=cards[i+1];if(!n){c.style.setProperty('--s',1);c.style.setProperty('--b',1);return}
-        const top=92+i*16,dist=n.getBoundingClientRect().top-top,t=Math.min(Math.max(1-dist/c.offsetHeight,0),1);
+        const top=88+i*14,dist=n.getBoundingClientRect().top-top,t=Math.min(Math.max(1-dist/c.offsetHeight,0),1);
         c.style.setProperty('--s',(1-.06*t).toFixed(4));c.style.setProperty('--b',(1-.35*t).toFixed(3));
       });
     }
@@ -611,7 +792,7 @@ addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(f
 addEventListener('resize',frame);frame();
 
 /* ---------- reveal ---------- */
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -10% 0px'});
 $$('[data-r]').forEach(el=>io.observe(el));
 
 /* ---------- pointer micro-interactions (desktop) ---------- */
