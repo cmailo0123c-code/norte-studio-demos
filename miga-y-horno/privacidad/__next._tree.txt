@@ -1,0 +1,6 @@
+:HL["/miga-y-horno/_next/static/chunks/1mep4g0xasmvt.css","style"]
+:HL["/miga-y-horno/_next/static/media/dm_sans_latin_wght_normal-s.p.0vz0i-gd50349.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/miga-y-horno/_next/static/media/fraunces_latin_opsz_normal-s.p.2bznoipp68vje.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"privacidad","h":96,"c":"$Q2"}]]
+0:{"b":"9Ug2T3q80CjoqLQyUTlDA","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
