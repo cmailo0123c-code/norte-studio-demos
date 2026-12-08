@@ -243,8 +243,24 @@ body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opa
   .card{grid-template-columns:minmax(0,.8fr) minmax(0,1.3fr);align-items:center}
   .vis{margin-right:calc(clamp(22px,4vw,56px)*-.4)}
 }
-@media(min-width:960px) and (min-height:860px){
-  .card{position:sticky;top:calc(88px + var(--k)*14px);min-height:min(640px,calc(100vh - 120px))}
+@media(min-width:960px){
+  .card{position:sticky;top:calc(82px + var(--k)*12px);min-height:min(640px,calc(100vh - 140px))}
+}
+@media(min-width:960px) and (max-height:900px){
+  .card{padding:clamp(22px,2.8vw,40px);gap:clamp(24px,3vw,40px)}
+  .card .facts{display:none}
+  .card h3{margin-top:12px;font-size:clamp(36px,4.2vw,62px)}
+  .card .where{margin-bottom:12px}
+  .card .pitch{font-size:16px;margin-bottom:14px}
+  .card .solves{margin-bottom:20px;gap:6px}
+}
+@media(min-width:960px) and (max-height:760px){
+  .card .pitch{display:none}
+  .card .solves{margin-bottom:16px}
+}
+@media(min-width:960px) and (max-height:660px){
+  .card .where{display:none}
+  .card{padding:22px 30px}
 }
 .tag{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:500;padding:6px 12px;border-radius:999px;background:color-mix(in srgb,var(--cfg) 8%,transparent);border:1px solid color-mix(in srgb,var(--cfg) 16%,transparent);color:color-mix(in srgb,var(--cfg) 80%,transparent)}
 .tag i{width:6px;height:6px;border-radius:50%;background:var(--cacc)}
@@ -793,10 +809,10 @@ function frame(){
   nav.classList.toggle('hide',y>lastY&&y>600&&!V.open);
   lastY=y;
   if(!reduce){
-    if(innerWidth>=960&&innerHeight>=860){
+    if(innerWidth>=960){
       cards.forEach((c,i)=>{
         const n=cards[i+1];if(!n){c.style.setProperty('--s',1);c.style.setProperty('--b',1);return}
-        const top=88+i*14,dist=n.getBoundingClientRect().top-top,t=Math.min(Math.max(1-dist/c.offsetHeight,0),1);
+        const top=82+i*12,dist=n.getBoundingClientRect().top-top,t=Math.min(Math.max(1-dist/c.offsetHeight,0),1);
         c.style.setProperty('--s',(1-.06*t).toFixed(4));c.style.setProperty('--b',(1-.35*t).toFixed(3));
       });
     }
