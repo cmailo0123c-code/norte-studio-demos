@@ -153,14 +153,14 @@ body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opa
 .intro body{overflow:hidden}
 .intro .h1 .w,.intro .lede,.intro .ctas,.intro .sim,.intro .nav .pill{animation-play-state:paused!important}
 #intro{position:fixed;inset:0;z-index:200;place-items:center;background-color:var(--bg);transition:background-color .9s var(--ease) .15s,opacity .5s .6s;overflow:hidden;-webkit-tap-highlight-color:transparent}
-#intro .ia{position:absolute;inset:-20%;background:radial-gradient(40% 35% at 50% 42%,rgba(198,166,118,.2),transparent 70%),radial-gradient(35% 30% at 30% 70%,rgba(62,122,92,.24),transparent 70%),radial-gradient(30% 30% at 72% 30%,rgba(159,214,203,.12),transparent 70%);opacity:0;animation:fadeIn 1.2s var(--ease) forwards;transition:filter .5s,opacity .6s}
+#intro .ia{position:absolute;inset:-20%;animation-duration:.5s!important;background:radial-gradient(40% 35% at 50% 42%,rgba(198,166,118,.2),transparent 70%),radial-gradient(35% 30% at 30% 70%,rgba(62,122,92,.24),transparent 70%),radial-gradient(30% 30% at 72% 30%,rgba(159,214,203,.12),transparent 70%);opacity:0;animation:fadeIn 1.2s var(--ease) forwards;transition:filter .5s,opacity .6s}
 #intro.flash .ia{filter:brightness(2.2) saturate(1.3)}
 .istack{position:relative;display:grid;justify-items:center;gap:clamp(26px,4vh,40px);width:100%}
 .mw{position:relative;width:clamp(120px,15vw,160px);aspect-ratio:1;transition:transform 1.1s cubic-bezier(.7,0,.2,1),opacity .6s .4s}
-.mw .dot{position:absolute;left:50%;top:50%;width:6px;height:6px;margin:-3px;border-radius:50%;background:var(--snow);opacity:0;transition:transform 1s cubic-bezier(.65,0,.15,1),opacity .5s}
+.mw .dot{position:absolute;left:50%;top:50%;width:6px;height:6px;margin:-3px;border-radius:50%;background:var(--snow);opacity:0;transition:transform .75s cubic-bezier(.65,0,.15,1),opacity .35s;will-change:transform}
 .mw .dot.pin{width:9px;height:9px;margin:-4.5px;border-radius:50% 50% 50% 0;background:#D6453D}
 .mark{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
-.mark .ring{stroke-dasharray:380;stroke-dashoffset:380;transition:stroke-dashoffset .6s var(--ease)}
+.mark .ring{stroke-dasharray:380;stroke-dashoffset:380;transition:stroke-dashoffset .45s var(--ease)}
 .drawn .mark .ring{stroke-dashoffset:0}
 .mark .lt{font:700 11px "Bricolage",sans-serif;fill:rgba(238,242,239,.7);text-anchor:middle;dominant-baseline:central;opacity:0;transform-box:fill-box;transform-origin:center;transform:scale(2.2);transition:opacity .3s,transform .5s var(--spring),fill .4s}
 .drawn .mark .lt{opacity:1;transform:none}
@@ -178,14 +178,14 @@ body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opa
 .iline .l1{font-size:clamp(28px,4.6vw,56px)}
 .iline .l2{font-size:clamp(40px,7.6vw,96px)}
 .iline .wd{display:inline-block;white-space:nowrap}
-.iline .ch{display:inline-block;opacity:0;transform:translateY(.55em) rotateX(-70deg);filter:blur(6px);transition:opacity .35s,transform .6s cubic-bezier(.16,1,.3,1),filter .4s;transition-delay:calc(var(--c)*22ms)}
+.iline .ch{display:inline-block;opacity:0;transform:translate3d(0,.6em,0) rotateX(-60deg);transition:opacity .3s linear,transform .55s cubic-bezier(.16,1,.3,1);transition-delay:calc(var(--c)*16ms);will-change:transform,opacity}
 .iline .l.on .ch{opacity:1;transform:none;filter:none}
-.iline .l.off .ch{opacity:0;transform:translateY(-.4em);filter:blur(8px);transition-delay:calc(var(--c)*8ms)}
+.iline .l.off .ch{opacity:0;transform:translate3d(0,-.45em,0);transition-duration:.25s,.35s;transition-delay:calc(var(--c)*5ms)}
 .iline .l2 .gr{background:linear-gradient(100deg,#F6E7C8 10%,var(--g1) 50%,var(--ice) 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
 .ibrand{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:600;color:var(--mute);opacity:0;transition:opacity .6s}
 .ibrand.on{opacity:1}
 .ibrand svg{width:22px;height:22px}
-.ibar{position:absolute;left:0;right:0;bottom:calc(22px + env(safe-area-inset-bottom));display:flex;justify-content:center;gap:10px;opacity:0;animation:fadeIn .5s .5s forwards}
+.ibar{position:absolute;left:0;right:0;bottom:calc(22px + env(safe-area-inset-bottom));display:flex;justify-content:center;gap:10px;opacity:0;animation:fadeIn .4s .2s forwards}
 .ibar button{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:600;padding:10px 16px;border-radius:999px;color:var(--mute);background:rgba(238,242,239,.06);border:1px solid var(--line);transition:background-color .25s,color .25s}
 .ibar button:hover{background:rgba(238,242,239,.12);color:var(--snow)}
 .ibar button svg{width:16px;height:16px}
@@ -201,7 +201,7 @@ body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opa
 .mw .dot{animation:drift 6s ease-in-out var(--dl,0s) infinite alternate}
 .mw .dot.fly{animation:none}
 @keyframes drift{from{transform:translate(var(--sx),var(--sy))}to{transform:translate(calc(var(--sx) + 14px),calc(var(--sy) - 18px))}}
-#intro:not(.go) .mark{opacity:0}
+
 #intro .mark{transition:opacity .4s}
 .gate{all:unset;cursor:pointer;position:relative;display:grid;justify-items:center;gap:10px;padding:18px 30px;border-radius:999px;transition:opacity .4s,transform .5s var(--spring)}
 .gate:focus-visible{outline:2px solid var(--ice);outline-offset:6px}
@@ -213,7 +213,7 @@ body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opa
 .gate:hover .gtop{transform:scale(1.04)}
 .gtop{transition:transform .4s var(--spring)}
 #intro.go .gate{opacity:0;transform:scale(.9);pointer-events:none;position:absolute}
-#intro:not(.go) .iline,#intro:not(.go) .ibrand{display:none}
+
 
 /* sound toggle in nav */
 .sndb{all:unset;cursor:pointer;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;color:var(--mute);transition:background-color .2s,color .2s;flex:none}
@@ -480,18 +480,18 @@ dialog.viewer[open] .vw{animation:vin .55s var(--ease) both}
 
 
 /* ---------- reveal ---------- */
-.js [data-r]{opacity:0;transform:translateY(28px);filter:blur(8px);transition:opacity 1s var(--ease),transform 1.1s var(--ease),filter 1s var(--ease);transition-delay:var(--d,0s)}
+.js [data-r]{opacity:0;transform:translate3d(0,30px,0);transition:opacity .8s var(--ease),transform 1s cubic-bezier(.16,1,.3,1);transition-delay:var(--d,0s)}
 .js [data-r].in{opacity:1;transform:none;filter:none}
 @media(prefers-reduced-motion:no-preference){
-  .js .h1 .w{opacity:0;filter:blur(14px);transform:translateY(.22em);font-variation-settings:"wdth" 75,"wght" 300;animation:word 1.3s var(--ease) forwards;animation-delay:calc(.08s * var(--i) + .15s)}
-  @keyframes word{to{opacity:1;filter:none;transform:none;font-variation-settings:"wdth" 84,"wght" 700}}
-  .js .h1 .w.hl{background-size:220% 100%;animation:word 1.3s var(--ease) calc(.08s * var(--i) + .15s) forwards,shimmer 5s linear 2.4s infinite}
+  .js .h1 .w{opacity:0;transform:translate3d(0,.55em,0) rotate(3deg);transform-origin:0 100%;animation:word .9s cubic-bezier(.16,1,.3,1) forwards;animation-delay:calc(.045s * var(--i));will-change:transform,opacity}
+  @keyframes word{to{opacity:1;transform:none}}
+  .js .h1 .w.hl{background-size:220% 100%;animation:word .9s cubic-bezier(.16,1,.3,1) calc(.045s * var(--i)) forwards,shimmer 5s linear 2s infinite}
   @keyframes shimmer{to{background-position:-220% 0}}
-  .js .lede,.js .ctas{animation:up 1.2s var(--ease) both}
-  .js .lede{animation-delay:.55s}.js .ctas{animation-delay:.7s}
-  .js .sim{animation:phoneIn 1.5s cubic-bezier(.16,1,.3,1) .35s both}
+  .js .lede,.js .ctas{animation:up 1s cubic-bezier(.16,1,.3,1) both}
+  .js .lede{animation-delay:.25s}.js .ctas{animation-delay:.35s}
+  .js .sim{animation:phoneIn 1.3s cubic-bezier(.16,1,.3,1) .1s both}
   @keyframes phoneIn{from{opacity:0;transform:perspective(1200px) translateY(110px) rotateX(32deg) rotateY(-20deg) scale(.86)}}
-  .js .nav .pill{animation:navIn 1s var(--ease) .2s both}
+  .js .nav .pill{animation:navIn .9s cubic-bezier(.16,1,.3,1) 0s both}
   @keyframes navIn{from{opacity:0;transform:translateY(-24px)}}
   @keyframes up{from{opacity:0;transform:translateY(40px)}}
 }
@@ -517,18 +517,13 @@ dialog.viewer[open] .vw{animation:vin .55s var(--ease) both}
       </svg>
       <span class="wave"></span><span class="wave w2"></span>
     </div>
-    <button class="gate" id="gate" type="button">
-      <span class="gring"></span>
-      <span class="gtop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>Toca para entrar</span>
-      <small>Sube el volumen</small>
-    </button>
     <div class="iline" id="iline" aria-hidden="true">
       <div class="l l1" data-t="Tus clientes ya te están buscando."></div>
       <div class="l l2" data-t="Te pongo en el mapa."></div>
     </div>
     <div class="ibrand" id="ibrand" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="18" fill="#EEF2EF"/><path d="M21 45V19l22 26V19" fill="none" stroke="#0E1513" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/></svg>Norte Studio</div>
   </div>
-  <div class="ibar"><button id="iskip" type="button">Saltar intro</button></div>
+  <div class="ibar"><button id="isnd" type="button"><span class="pulse"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg><span class="t">Toca para activar el sonido</span></button><button id="iskip" type="button">Saltar intro</button></div>
 </div>
 <a class="skip" href="#problema">Ir al contenido</a>
 
@@ -866,47 +861,49 @@ const SFX=(()=>{
   };
 })();
 
-/* ---------- intro: tap to enter (unlocks sound) -> chaos -> order -> north -> message ---------- */
+/* ---------- intro: starts on its own -> chaos -> order -> north -> message ---------- */
 (()=>{
   const I=$('#intro');
   if(!root.classList.contains('intro')){I&&I.remove();return}
-  const mw=$('#mw'),needle=$('#needle'),ibrand=$('#ibrand'),l1=I.querySelector('.l1'),l2=I.querySelector('.l2'),gate=$('#gate');
-  const T=[];const at=(ms,f)=>T.push(setTimeout(()=>{if(!done)f()},ms));let done=false,started=false;
+  const mw=$('#mw'),needle=$('#needle'),ibrand=$('#ibrand'),l1=I.querySelector('.l1'),l2=I.querySelector('.l2'),isnd=$('#isnd');
+  const T=[];const at=(ms,f)=>T.push(setTimeout(()=>{if(!done)f()},ms));let done=false;
   function build(el){let c=0;el.innerHTML=el.dataset.t.split(' ').map(w=>`<span class="wd${w==='mapa.'?' gr':''}">`+[...w].map(ch=>`<span class="ch" style="--c:${c++}">${ch}</span>`).join('')+'</span>').join(' ');return c}
   const n1=build(l1);build(l2);
-  /* floating dots while waiting */
   const N=34,dots=[];
-  for(let i=0;i<N;i++){const d=document.createElement('span');d.className='dot'+(i%6===0?' pin':'');
-    const sx=(Math.random()-.5)*innerWidth*.92,sy=(Math.random()-.5)*innerHeight*.84;d.style.setProperty('--sx',sx+'px');d.style.setProperty('--sy',sy+'px');d.style.setProperty('--dl',(-Math.random()*6)+'s');
-    d.style.transform=`translate(${sx}px,${sy}px)`;mw.appendChild(d);dots.push(d)}
-  requestAnimationFrame(()=>dots.forEach((d,i)=>{d.style.opacity=.7;d.style.transitionDelay=(i*15)+'ms'}));
-  function start(){if(started)return;started=true;SFX.enable();SFX.enter();I.classList.add('go');
-    const R=mw.offsetWidth/2*0.91;
-    at(250,()=>{SFX.gather();dots.forEach((d,i)=>{const a=i/N*Math.PI*2-Math.PI/2;d.classList.add('fly');d.style.transitionDelay=(Math.random()*300)+'ms';d.style.transform=`translate(${Math.cos(a)*R}px,${Math.sin(a)*R}px) scale(.55)`})});
-    at(1150,()=>{mw.classList.add('drawn');dots.forEach(d=>{d.style.transitionDelay='0ms';d.style.opacity=0});[0,1,2,3].forEach(i=>setTimeout(()=>SFX.step(i),i*85))});
-    at(1050,()=>{mw.classList.add('spin');const D=1450,from=-1440;let t0=null,last=Math.floor(from/30),k=0;
-      const ease=u=>{const c=1.15;return 1+(c+1)*Math.pow(u-1,3)+c*Math.pow(u-1,2)};
-      function f(now){if(done)return;if(t0===null)t0=now;const u=Math.min((now-t0)/D,1),ang=from-from*ease(u);
-        needle.style.transform=`rotate(${ang}deg)`;const seg=Math.floor(ang/30);if(seg!==last){last=seg;SFX.tick(k++)}
-        if(u<1)requestAnimationFrame(f);else{needle.style.transform='rotate(0deg)';lock()}}
-      requestAnimationFrame(f)});
-    T.push(setTimeout(()=>{if(!mw.classList.contains('locked'))lock()},4000));
-  }
+  for(let i=0;i<N;i++){const d=document.createElement('span');d.className='dot fly'+(i%6===0?' pin':'');
+    const sx=(Math.random()-.5)*innerWidth*.92,sy=(Math.random()-.5)*innerHeight*.84;d.style.transform=`translate3d(${sx}px,${sy}px,0)`;mw.appendChild(d);dots.push(d)}
+  I.classList.add('go');
+  requestAnimationFrame(()=>dots.forEach(d=>d.style.opacity=.8));
+  const R=mw.offsetWidth/2*0.91;
+  at(120,()=>{SFX.gather();dots.forEach((d,i)=>{const a=i/N*Math.PI*2-Math.PI/2;d.style.transitionDelay=(Math.random()*220)+'ms';d.style.transform=`translate3d(${Math.cos(a)*R}px,${Math.sin(a)*R}px,0) scale(.55)`})});
+  at(820,()=>{mw.classList.add('drawn');dots.forEach(d=>{d.style.transitionDelay='0ms';d.style.opacity=0});[0,1,2,3].forEach(i=>setTimeout(()=>SFX.step(i),i*70))});
+  at(700,()=>{mw.classList.add('spin');const D=1150,from=-1080;let t0=null,last=Math.floor(from/30),k=0;
+    const ease=u=>{const c=1.15;return 1+(c+1)*Math.pow(u-1,3)+c*Math.pow(u-1,2)};
+    function f(now){if(done)return;if(t0===null)t0=now;const u=Math.min((now-t0)/D,1),ang=from-from*ease(u);
+      needle.style.transform=`rotate(${ang}deg)`;const seg=Math.floor(ang/30);if(seg!==last){last=seg;SFX.tick(k++)}
+      if(u<1)requestAnimationFrame(f);else{needle.style.transform='rotate(0deg)';lock()}}
+    requestAnimationFrame(f)});
+  T.push(setTimeout(()=>lock(),2600));
   let isLocked=false;
-  function lock(){if(isLocked||done)return;isLocked=true;mw.classList.add('locked');I.classList.add('flash');setTimeout(()=>I.classList.remove('flash'),260);SFX.lock();
-    at(380,()=>{l1.classList.add('on');for(let i=0;i<Math.min(n1,30);i+=2)setTimeout(SFX.type,i*22)});
-    at(2050,()=>{l1.classList.remove('on');l1.classList.add('off')});
-    at(2300,()=>{l2.classList.add('on');SFX.rise()});
-    at(3200,()=>ibrand.classList.add('on'));
-    at(3750,finish)}
+  function lock(){if(isLocked||done)return;isLocked=true;mw.classList.add('locked');I.classList.add('flash');setTimeout(()=>I.classList.remove('flash'),220);SFX.lock();
+    at(200,()=>{l1.classList.add('on');for(let i=0;i<Math.min(n1,30);i+=2)setTimeout(SFX.type,i*16)});
+    at(1550,()=>{l1.classList.remove('on');l1.classList.add('off')});
+    at(1700,()=>{l2.classList.add('on');SFX.rise()});
+    at(2300,()=>ibrand.classList.add('on'));
+    at(2800,finish)}
   function finish(){if(done)return;done=true;T.forEach(clearTimeout);SFX.whoosh();I.classList.add('out');
-    setTimeout(()=>{root.classList.remove('intro');dispatchEvent(new Event('introdone'))},420);setTimeout(()=>I.remove(),1400)}
-  I.addEventListener('click',e=>{if(e.target.closest('#iskip'))return;start()});
-  $('#iskip').addEventListener('click',e=>{e.stopPropagation();if(!started){SFX.enable()}finish()});
-  addEventListener('keydown',e=>{if(e.key==='Escape')finish();else if(e.key==='Enter'||e.key===' '){e.preventDefault();start()}});
-  gate.focus({preventScroll:true});
+    root.classList.remove('intro');dispatchEvent(new Event('introdone'));setTimeout(()=>I.remove(),1300)}
+  const wake=()=>{if(!SFX.on)SFX.enable()};
+  I.addEventListener('pointerdown',e=>{if(!e.target.closest('#iskip'))wake()});
+  isnd.addEventListener('click',e=>{e.stopPropagation();SFX.toggle()});
+  SFX.sub(on=>{isnd.classList.toggle('snd-on',on);isnd.querySelector('.t').textContent=on?'Sonido activado':'Toca para activar el sonido'});
+  $('#iskip').addEventListener('click',e=>{e.stopPropagation();wake();finish()});
+  addEventListener('keydown',e=>{wake();if(e.key==='Escape')finish()});
 })();
-
+/* sound on the first tap/click anywhere (browsers require a gesture), unless muted before */
+(()=>{let p=null;try{p=localStorage.getItem('ns-snd')}catch(e){}if(p==='0')return;
+  const go=()=>{if(!SFX.on)SFX.enable();removeEventListener('pointerdown',go,true);removeEventListener('keydown',go,true)};
+  addEventListener('pointerdown',go,true);addEventListener('keydown',go,true)})();
 const whenReady=cb=>root.classList.contains('intro')?addEventListener('introdone',cb,{once:true}):cb();
 
 /* headline */
@@ -940,7 +937,7 @@ function runSim(){
     setTimeout(()=>{if(!userTouched)setBetter(true)},4200);
   }},55);
 }
-new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){o.disconnect();whenReady(()=>setTimeout(runSim,900))}},{threshold:.3}).observe(sim);
+new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){o.disconnect();whenReady(()=>setTimeout(runSim,450))}},{threshold:.3}).observe(sim);
 
 /* ---------- demo cards ---------- */
 const stack=$('#stack');
